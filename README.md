@@ -34,7 +34,7 @@ Quando não estou programando, provavelmente estou ouvindo música, lendo alguma
 - **[pop-search](https://github.com/GLavrador/pop-search)**: busca semântica de vídeos com IA multimodal. `TypeScript` `IA`
 - **[rickedex](https://github.com/GLavrador/rickedex)**: app mobile estilo "Pokédex" de Rick & Morty. `Flutter` `Dart`
 
-<img src="assets/music.svg" alt="Minha última trilha sonora" />
+<img src="assets/music-title.svg" alt="Minha última trilha sonora" />
 
 <p align="center">
   <img align="middle" src="assets/notes_left.svg" alt="" />
