@@ -37,9 +37,9 @@ Quando não estou programando, provavelmente estou ouvindo música, lendo alguma
 <img src="assets/music-title.svg" alt="Minha última trilha sonora" />
 
 <p align="center">
-  <img align="middle" src="assets/notes_left.svg" alt="" />
-  <a href="https://open.spotify.com/user/31fs7lj7bbxqerva6gyue4w7k5n4"><img align="middle" width="300" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31fs7lj7bbxqerva6gyue4w7k5n4&cover_image=true&theme=spotify-embed&show_offline=false" alt="Música tocando agora no Spotify" /></a>
-  <img align="middle" src="assets/notes_right.svg" alt="" />
+  <img align="middle" width="80" src="assets/notes_left.svg" alt="" />
+  <a href="https://open.spotify.com/user/31fs7lj7bbxqerva6gyue4w7k5n4"><img align="middle" width="280" src="https://spotify-github-profile.kittinanx.com/api/view?uid=31fs7lj7bbxqerva6gyue4w7k5n4&cover_image=true&theme=spotify-embed&show_offline=false" alt="Música tocando agora no Spotify" /></a>
+  <img align="middle" width="80" src="assets/notes_right.svg" alt="" />
 </p>
 
 <p align="center"><sub>atualiza sozinho com o que estou ouvindo no Spotify</sub></p>
